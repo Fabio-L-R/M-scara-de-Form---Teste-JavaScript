@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Máscara</title>
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+
+        <div id="form">
+            <input id="nome" type="text" placeholder="Nome: ">
+            <input id="endereco" type="text" placeholder="Endereço: ">
+            <input id="cep" type="text" placeholder="CEP: " maxlength="10" oninput=maskcep()>
+            <input id="cpf" type="text" placeholder="CPF: " maxlength="14" oninput=maskcpf()>
+            <input id="telefone" type="text" placeholder="Telefone: " maxlength="16" oninput=masktelefone()>
+            <input id="cnpj" type="text" placeholder="CNPJ: " maxlength="18" oninput=maskcnpj()>
+            <input id="codigo" type="text" placeholder="Código: "maxlength="20" oninput=maskcodigo()>
+        </div>
+        
+    </body>
+
+</html>
